@@ -1,6 +1,6 @@
 # 📚 Blackboard → WhatsApp Assignment Reminder Bot
 
-![Tests](../../actions/workflows/tests.yml/badge.svg)
+[![Tests](https://github.com/Sai_Karthik_Atla/blackboard-whatsapp-reminder/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR-USERNAME/blackboard-whatsapp-reminder/actions/workflows/tests.yml)
 
 A serverless bot that watches my **Blackboard** course calendar and sends me **WhatsApp reminders** so I never miss a deadline.
 It runs every hour on **GitHub Actions**, so there's no server to host and it costs nothing.
